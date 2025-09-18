@@ -24,8 +24,8 @@ node-express-demo/
 
 1. **Clone or Download**
 
-   ```git clone https://github.com/Satvika-Kottapalli/node-express-demo.git```
-   ```cd hello-express```
+   - ```git clone https://github.com/Satvika-Kottapalli/node-express-demo.git```
+   - ```cd node-express-demo```
 
 
 Or download the ZIP from GitHub and extract it.
@@ -70,3 +70,4 @@ npm install → Installs all required dependencies
 - Blank page
 
    Check if the server is running in the terminal.
+
