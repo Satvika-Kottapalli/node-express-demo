@@ -7,9 +7,9 @@ This project is designed as a beginner-friendly example to learn how to run Node
 
 ## 📂 Project Structure
 node-express-demo/
-│-- index.js        # Main server file
-│-- package.json    # Project configuration & dependencies
-│-- package-lock.json
+- index.js        # Main server file
+- package.json    # Project configuration & dependencies
+- package-lock.json
 
 
 
@@ -68,4 +68,5 @@ npm install → Installs all required dependencies
 - Make sure Node.js and npm are installed correctly.
 
 - Blank page
+
    Check if the server is running in the terminal.
